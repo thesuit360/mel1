@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse a demo collection inspired by Melcom, Where Ghana Shops.">
+    <title>Shop | Melcom</title>
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <div class="topline">
+        <div class="container topline-inner"><span>Everyday value, all under one roof.</span>
+            <div><a href="index.html#about">About Melcom</a><span class="top-sep">|</span><a
+                    href="index.html#contact">Help &amp; contact</a></div>
+        </div>
+    </div>
+    <header class="site-header">
+        <div class="container nav"><a class="brand" href="index.html" aria-label="Melcom home"><span class="brand-pin"
+                    aria-hidden="true"><span></span></span><span class="brand-word">MELCOM<small>WHERE <i>GHANA</i>
+                        SHOPS</small></span></a><button class="nav-toggle" aria-label="Toggle menu"
+                aria-expanded="false">☰</button>
+            <nav class="nav-links"><a href="index.html">Home</a><a href="shop.html" aria-current="page">Shop</a><a
+                    href="index.html#departments">Departments</a><a href="index.html#about">Our story</a></nav><a
+                class="store-link" href="https://melcomgroup.com/find-a-store/" target="_blank" rel="noreferrer"><span
+                    class="store-icon">⌖</span><span>Find a store<small>Across Ghana</small></span></a><button
+                class="cart-btn" data-cart-open aria-label="Open shopping cart">Cart <span
+                    class="cart-icon">▣</span><span class="badge" data-cart-count>0</span></button>
+        </div>
+    </header>
+    <main>
+        <section class="shop-hero">
+            <div class="container shop-head">
+                <div>
+                    <p class="eyebrow">THE MELCOM EDIT</p>
+                    <h1>Shop the <em>good stuff.</em></h1>
+                    <p class="lead">A little inspiration for your home, your work and everything in between.</p>
+                </div>
+                <div class="shop-head-art"><span>MORE TO<br>DISCOVER</span><i>✳</i></div>
+            </div>
+        </section>
+        <section class="section shop-section">
+            <div class="container">
+                <div class="toolbar">
+                    <div class="chips" id="filters"></div>
+                    <div class="toolbar-right"><label class="search-wrap"><span>⌕</span><input type="search" id="search"
+                                placeholder="Search the collection" aria-label="Search products"></label><select
+                            id="sort" aria-label="Sort products">
+                            <option value="featured">Featured</option>
+                            <option value="price-asc">Price: low to high</option>
+                            <option value="price-desc">Price: high to low</option>
+                            <option value="name">Name A–Z</option>
+                        </select></div>
+                </div>
+                <div class="result-line">
+                    <p class="result-count" id="result-count"></p><span>Prices in Ghana cedis <b>GH₵</b></span>
+                </div>
+                <div class="product-grid" id="product-grid"></div>
+                <p class="demo-note">Demo storefront: items, imagery and prices are examples and do not represent
+                    current Melcom stock or offers.</p>
+            </div>
+        </section>
+        <section class="shop-banner">
+            <div class="container shop-banner-inner"><span class="banner-star">✳</span>
+                <div><b>Good things are closer than you think.</b><small>Find your nearest Melcom store anywhere across
+                        Ghana.</small></div><a href="https://melcomgroup.com/find-a-store/" target="_blank"
+                    rel="noreferrer">Find a store →</a>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-main"><a class="brand footer-brand" href="index.html"><span class="brand-pin"
+                    aria-hidden="true"><span></span></span><span class="brand-word">MELCOM<small>WHERE <i>GHANA</i>
+                        SHOPS</small></span></a>
+            <p>Good things for every home. A Ghanaian retail name since 1989.</p>
+            <nav><a href="index.html">Home</a><a href="https://melcomgroup.com/find-a-store/" target="_blank"
+                    rel="noreferrer">Find a store</a><a href="https://melcom.com/faqs" target="_blank"
+                    rel="noreferrer">FAQs</a><a href="https://melcom.com/" target="_blank" rel="noreferrer">Official
+                    website</a></nav>
+        </div>
+        <div class="container footer-bottom"><span>© <span id="year"></span> Melcom. Design concept for
+                demonstration.</span><span>Made for Ghana <b>♥</b></span></div>
+    </footer>
+    <div class="overlay" data-cart-close></div>
+    <aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping cart">
+        <div class="cart-head">
+            <div>
+                <p class="eyebrow">YOUR GOOD FINDS</p>
+                <h2>Your cart</h2>
+            </div><button class="icon-btn" data-cart-close aria-label="Close cart">×</button>
+        </div>
+        <ul class="cart-items" id="cart-items"></ul>
+        <div class="cart-foot">
+            <div class="cart-total"><span>Subtotal</span><strong id="cart-total">GH₵0.00</strong></div>
+            <p class="cart-disclaimer">Demo checkout only. No payment will be taken.</p><button
+                class="btn btn-red btn-block" data-checkout>Continue <span>→</span></button>
+        </div>
+    </aside>
+    <div class="toast" role="status"></div>
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/shop.js"></script>
+</body>
+
+</html>
